@@ -9,8 +9,8 @@
    12.25
   ],
   [
-   166.75,
-   45.25
+   163.75,
+   50.5
   ],
   [
    20.1,
@@ -1430,9 +1430,9 @@
   },
   "SW_PWR1": {
    "x": 78.5,
-   "y": 2.0,
+   "y": 3.6,
    "src": "api:C431540",
-   "theta": 0,
+   "theta": 180,
    "layer": "2",
    "lcsc": "C431540",
    "attrs": "package`SW-TH_MSK12C02`Supplier`LCSC`Manufacturer`SHOU HAN`Manufacturer Part`MSK12C02`Supplier Part`C431540`JLCPCB Part Class`Extended Part`",
@@ -1444,10 +1444,10 @@
    }
   },
   "J1": {
-   "x": 108.0,
-   "y": 7.0,
+   "x": 163.75,
+   "y": 42.2,
    "src": "api:C295747",
-   "theta": 180,
+   "theta": 90,
    "layer": "2",
    "lcsc": "C295747",
    "attrs": "package`CONN-SMD_P2.00_S2B-PH-SM4-TB-LF-SN`Supplier`LCSC`Manufacturer`JST`Manufacturer Part`S2B-PH-SM4-TB(LF)(SN)`Supplier Part`C295747`JLCPCB Part Class`Extended Part`",
@@ -1462,7 +1462,7 @@
    "x": 140.0,
    "y": 2.0,
    "src": "api:C492403",
-   "theta": 90,
+   "theta": 0,
    "layer": "2",
    "lcsc": "C492403",
    "attrs": "package`HDR-TH_4P-P2.54-V-M`Supplier`LCSC`Manufacturer`XFCN`Manufacturer Part`PZ254V-11-04P`Supplier Part`C492403`JLCPCB Part Class`Extended Part`",

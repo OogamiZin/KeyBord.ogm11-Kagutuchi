@@ -53,9 +53,9 @@ put('R3', 56.6, 2.7, 'jupiter:R1'); put('R4', 58.3, 2.7, 'jupiter:R1')
 put('C5', 61.8, 1.6, 'jupiter:C2'); put('C6', 61.8, 4.0, 'jupiter:C2')
 put('C4', 65.6, 2.6, 'jupiter:C2')
 put('Q1', 69.6, 2.8, 'api:C15127')
-put('SW_PWR1', 78.5, 2.0, 'api:C431540')
-put('J1', 108.0, 7.0, 'api:C295747', 180)
-put('J2', 140.0, 2.0, 'api:C492403', 90)
+put('SW_PWR1', 78.5, 3.6, 'api:C431540', 180)   # レバーを奥の縁へ
+put('J1', 163.75, 42.2, 'api:C295747', 90)      # SW33 と SW34 の間の空き
+put('J2', 140.0, 2.0, 'api:C492403', 0)
 # ---- モジュール（SW40 と SW41 の間、アンテナを手前の縁へ）
 put('U3', 100.5, 60.75, 'api:C5119772', 180)
 put('X1', 90.0, 57.5, 'api:C32346')
@@ -65,7 +65,7 @@ put('SW_RST1', 76.0, 56.8, 'api:C318884')
 
 missing = set(nets) - set(P)
 assert not missing, missing
-holes = [(186.4, 12.25), (166.75, 45.25), (20.1, 58.5), (58.4, 58.5), (149.75, 58.5)]
+holes = [(186.4, 12.25), (163.75, 50.5), (20.1, 58.5), (58.4, 58.5), (149.75, 58.5)]
 out = dict(board=dict(w=W, h=H), holes=holes, hole_d=2.2, parts=P,
            keys={k: v for k, v in key.items() if not k.startswith('ENC')})
 json.dump(out, open(os.path.join(HERE, 'placement.json'), 'w'), ensure_ascii=False, indent=1)
