@@ -1,0 +1,72 @@
+#!/usr/bin/env python3
+"""ogm11-Kagutuchi の部品配置（placement.json）を作る。座標は mm、基板左上(奥・左)が原点、y は手前向き。
+theta は部品テンプレートからの時計回り回転（度）。layer 2=裏面、1=表面。"""
+import json, os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from parse_sch import parse
+
+PX, PY = 17.0, 16.5
+X0, Y0 = 1.0, 4.0           # キー領域の左上（奥側に 3mm の帯）
+W, H = 206.0, 71.0
+ROWS = {0: [('ENC1', 0.38)] + [(f'SW{3+i}', 1.25 + i) for i in range(10)] + [('ENC2', 11.49)],
+        1: [(f'SW{13+i}', 0.5 + i) for i in range(12)],
+        2: [('SW25', 0.75)] + [(f'SW{26+i}', 2.0 + i) for i in range(8)] + [('SW34', 10.5), ('SW35', 11.5)],
+        3: [('SW36', 0.5), ('SW37', 1.75), ('SW38', 2.75), ('SW39', 4.0), ('SW40', 5.25), ('SW41', 6.75),
+            ('SW42', 8.0), ('SW43', 9.5), ('SW44', 10.5), ('SW45', 11.5)]}
+key = {}
+for r, lst in ROWS.items():
+    for ref, xu in lst:
+        key[ref] = (round(X0 + xu * PX, 3), round(Y0 + (r + 0.5) * PY, 3))
+
+sch = parse(os.path.join(HERE, '..', 'ogm11-Kagutuchi-schematic.json'))
+nets = {L['ref']: L['nets'] for L in sch}
+lcsc = {L['ref']: L['kv'].get('Supplier Part') for L in sch}
+attrs = {L['ref']: L['head'][3] for L in sch}
+# スイッチ → ダイオード（MX ネット経由）
+mx2d = {L['nets']['2']: L['ref'] for L in sch if lcsc[L['ref']] == 'C81598'}
+
+P = {}
+def put(ref, x, y, src, theta=0, layer='2'):
+    P[ref] = dict(x=round(x, 3), y=round(y, 3), src=src, theta=theta, layer=layer,
+                  lcsc=lcsc[ref], attrs=attrs[ref], nets=nets[ref])
+
+for ref, (kx, ky) in key.items():
+    if ref.startswith('ENC'):
+        put(ref, kx, ky, 'jupiter:ENC1', 0, '1')
+        d = mx2d[nets[ref]['E']]
+        put(d, kx, ky + 10.75, 'jupiter:D3', 90)            # 横向き
+    else:
+        put(ref, kx - 2.5, ky + 4.8, 'jupiter:SW3', 0)       # ソケット（Jupiter と同じ相対位置）
+        d = mx2d[nets[ref]['2']]
+        put(d, kx - 7.5, ky - 3.5, 'jupiter:D3', 180)        # 縦向き・アノードが下（ソケット側）
+
+# ---- 奥の帯（電源まわり）
+put('USBC1', 23.25, 5.07, 'jupiter:USBC1', 0)
+put('R1', 29.6, 2.7, 'jupiter:R1'); put('R2', 31.4, 2.7, 'jupiter:R1')
+put('D1', 35.4, 2.8, 'jupiter:D1')
+put('C1', 39.6, 2.6, 'jupiter:C2')
+put('U1', 44.0, 2.8, 'jupiter:U4')
+put('C2', 48.4, 1.6, 'jupiter:C2'); put('C3', 48.4, 4.0, 'jupiter:C2')
+put('U2', 53.0, 2.8, 'api:C3235557')
+put('R3', 56.6, 2.7, 'jupiter:R1'); put('R4', 58.3, 2.7, 'jupiter:R1')
+put('C5', 61.8, 1.6, 'jupiter:C2'); put('C6', 61.8, 4.0, 'jupiter:C2')
+put('C4', 65.6, 2.6, 'jupiter:C2')
+put('Q1', 69.6, 2.8, 'api:C15127')
+put('SW_PWR1', 78.5, 2.0, 'api:C431540')
+put('J1', 108.0, 7.0, 'api:C295747', 180)
+put('J2', 140.0, 2.0, 'api:C492403', 90)
+# ---- モジュール（SW40 と SW41 の間、アンテナを手前の縁へ）
+put('U3', 100.5, 60.75, 'api:C5119772', 180)
+put('X1', 90.0, 57.5, 'api:C32346')
+put('C10', 87.0, 55.0, 'jupiter:C2'); put('C11', 92.6, 55.0, 'jupiter:C2')
+put('C7', 111.7, 54.8, 'jupiter:C2'); put('C8', 111.7, 56.8, 'jupiter:C2'); put('C9', 111.7, 58.8, 'jupiter:C2')
+put('SW_RST1', 76.0, 56.8, 'api:C318884')
+
+missing = set(nets) - set(P)
+assert not missing, missing
+holes = [(186.4, 12.25), (166.75, 45.25), (20.1, 58.5), (58.4, 58.5), (149.75, 58.5)]
+out = dict(board=dict(w=W, h=H), holes=holes, hole_d=2.2, parts=P,
+           keys={k: v for k, v in key.items() if not k.startswith('ENC')})
+json.dump(out, open(os.path.join(HERE, 'placement.json'), 'w'), ensure_ascii=False, indent=1)
+print(len(P), 'parts')
