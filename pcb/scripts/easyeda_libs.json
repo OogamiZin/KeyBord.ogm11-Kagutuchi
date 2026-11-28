@@ -1,0 +1,203 @@
+{
+ "C165948": {
+  "attrs": "package`USB-C_SMD-TYPE-C-31-M-12_1`Contributor`LCSC`Supplier`LCSC`Supplier Part`C165948`Manufacturer`韩国韩荣`Manufacturer Part`TYPE-C-31-M-12`JLCPCB Part Class`Extended Part`",
+  "puuid": "d556fcebb18d4647a249a7d49ea0c41d",
+  "uuid": "df8405e2fa0e40a984c435ad4c8d5cf3",
+  "hash": "86f72173da8c737a",
+  "datastrid": "77cb10235e194b08ab3d719b34c2c6af",
+  "utime": "1757297676",
+  "last": "1a498056e260460587f3a72b780a2a35",
+  "name": "TYPE-C-31-M-12"
+ },
+ "C23186": {
+  "attrs": "package`R0603`nameAlias`Value`Supplier`LCSC`Manufacturer Part`0603WAF5101T5E`Manufacturer`UNI-ROYAL(厚声)`Supplier Part`C23186`Value`5.1kΩ`JLCPCB Part Class`Basic Part`",
+  "puuid": "398691f1f785460098bbe5ee6590333c",
+  "uuid": "faac4ade3bc4e3dd5ad2239bdc7375c1",
+  "hash": "83a63f3044070fe5",
+  "datastrid": "752ffc47e35244c69a407fc665aed78a",
+  "utime": "1542396206",
+  "last": "9e4cf609aa13466099abbfb3300b3990",
+  "name": "0603WAF5101T5E"
+ },
+ "C7519": {
+  "attrs": "package`SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL`Supplier`LCSC`Manufacturer Part`USBLC6-2SC6`Manufacturer`ST(意法半导体)`Supplier Part`C7519`JLCPCB Part Class`Extended Part`",
+  "puuid": "9a066f903e65476fa74739d5e9b0ceb9",
+  "uuid": "500a3f7114117ba365957f7c04b0814c",
+  "hash": "f0e37adad9f793a4",
+  "datastrid": "53029eab50dd45009e624db4331cecc4",
+  "utime": "1677582088",
+  "last": "51a791e92fbc4350ae1282de8e081c9b",
+  "name": "USBLC6-2SC6"
+ },
+ "C14663": {
+  "attrs": "package`C0603`nameAlias`Value`Supplier`LCSC`Manufacturer`YAGEO(国巨)`Manufacturer Part`CC0603KRX7R9BB104`Value`100nF`Supplier Part`C14663`JLCPCB Part Class`Basic Part`",
+  "puuid": "f8151fdc728a41ebbc304e11d39e5437",
+  "uuid": "154b66255b01a09bf1c88bb1ea89be78",
+  "hash": "5f132146be8f8f5d",
+  "datastrid": "482ded5a30dc4a2daf6432cdb52d7e55",
+  "utime": "1542796025",
+  "last": "1449526df05643fb96b2ab466dc2cd52",
+  "name": "CC0603KRX7R9BB104"
+ },
+ "C96446": {
+  "attrs": "package`C0603`nameAlias`Value`Supplier`LCSC`Manufacturer Part`CL10A106MA8NRNC`Manufacturer`SAMSUNG(三星)`Value`10uF`Supplier Part`C96446`JLCPCB Part Class`Basic Part`",
+  "puuid": "f8151fdc728a41ebbc304e11d39e5437",
+  "uuid": "637415f70eb949abfaeba2abe658ee9b",
+  "hash": "0e3c80dfdc73e7f3",
+  "datastrid": "ea777f880cf847c68b5bb108409f4029",
+  "utime": "1713775438",
+  "last": "1449526df05643fb96b2ab466dc2cd52",
+  "name": "CL10A106MA8NRNC"
+ },
+ "C15849": {
+  "attrs": "package`C0603`nameAlias`Value`Supplier`LCSC`Manufacturer Part`CL10A105KB8NNNC`Manufacturer`SAMSUNG(三星)`Value`1uF`Supplier Part`C15849`JLCPCB Part Class`Basic Part`",
+  "puuid": "f8151fdc728a41ebbc304e11d39e5437",
+  "uuid": "637415f70eb949abfaeba2abe658ee9b",
+  "hash": "8eef868fcca3130e",
+  "datastrid": "ea777f880cf847c68b5bb108409f4029",
+  "utime": "1713775438",
+  "last": "1449526df05643fb96b2ab466dc2cd52",
+  "name": "CL10A105KB8NNNC"
+ },
+ "C5446": {
+  "attrs": "package`SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR`Supplier`LCSC`Manufacturer`TOREX(特瑞仕)`Manufacturer Part`XC6206P332MR-G`Supplier Part`C5446`JLCPCB Part Class`Basic Part`",
+  "puuid": "b3b82869fa924bae820e3a6cfb44d689",
+  "uuid": "9a6753e3870e4f5ca7d2458b4aaa2de4",
+  "hash": "5efe6d7f1f403c6f",
+  "datastrid": "c3985a7f5cdc4241a469252127b105e9",
+  "utime": "1577930580",
+  "last": "75c40568f9f244d0b97f815dc53fefff",
+  "name": "XC6206P332MR-G"
+ },
+ "C255515": {
+  "attrs": "package`SW-TH_EC11E18244A5`Contributor`LCSC`Supplier`LCSC`Supplier Part`C255515`Manufacturer`ALPSALPINE(阿尔卑斯阿尔派)`Manufacturer Part`EC11E18244A5`JLCPCB Part Class`Extended Part`",
+  "puuid": "12fc2cdfaefa4e129201bb187d3e3180",
+  "uuid": "078df3acb5de4d10a73441527b837b34",
+  "hash": "ef0fe0aaa13bab34",
+  "datastrid": "d489721d41c7423fbd3ca6c3e990d0e1",
+  "utime": "1583757424",
+  "last": "48a4ba68fef04828baad3933f90abca8",
+  "name": "EC11E18244A5"
+ },
+ "C81598": {
+  "attrs": "package`SOD-123F_L2.7-W1.6-LS3.8-RD`Supplier`LCSC`Manufacturer`ST(先科)`Manufacturer Part`1N4148W`Supplier Part`C81598`JLCPCB Part Class`Basic Part`",
+  "puuid": "1ea2e7045b10400cba09c2b065998c9f",
+  "uuid": "4f3ab571bad286ee7cb84c878c7feb74",
+  "hash": "c4b29f579ce049a2",
+  "datastrid": "18f7c5c1a4bc421891475ee479773b6b",
+  "utime": "1635404384",
+  "last": "2ff0e6b234a649c795fc12d28d3a412e",
+  "name": "1N4148W"
+ },
+ "C5333465": {
+  "attrs": "package`CONN-SMD_HOTPLUGPAKAGE__C9900010116`Contributor`lcsc`Supplier`LCSC`Supplier Part`C5333465`Manufacturer`Kailh(凯华)`Manufacturer Part`CPG135001S30`JLCPCB Part Class`Extended Part`",
+  "puuid": "2746329071b547518009ee98b34fb8aa",
+  "uuid": "bcb464816eee4359bd4d78c12a654a06",
+  "hash": "fe741ae36eaac2c9",
+  "datastrid": "6d9cc2f33b544e03a543fde16f855acf",
+  "utime": "1682329007",
+  "last": "65c83b5ef5ff44a28763c49ed6d6b247",
+  "name": "CPG135001S30"
+ },
+ "C5119772": {
+  "attrs": "package`COMM-SMD_MDBT50Q-1MV2`Supplier`LCSC`Manufacturer`RAYTAC`Manufacturer Part`MDBT50Q-P1MV2`Supplier Part`C5119772`JLCPCB Part Class`Extended Part`",
+  "puuid": "8b4359d75c2d4b858d3f8e9433fe8113",
+  "uuid": "2c96fe15e2b3487fa393fa292a849dac",
+  "hash": "",
+  "datastrid": "9ceffab0c2144401b4dc59ea48ab792f",
+  "utime": "1763109715",
+  "last": "",
+  "name": "MDBT50Q-P1MV2"
+ },
+ "C3235557": {
+  "attrs": "package`SOT-583-8_L2.1-W1.6-P0.50-LS1.6-BL`Supplier`LCSC`Manufacturer`TI`Manufacturer Part`TPS2116DRLR`Supplier Part`C3235557`JLCPCB Part Class`Extended Part`",
+  "puuid": "ac2489f7b47149f1a120651fa0224fee",
+  "uuid": "d0a6bcfa7d3b4e15bebeea2ba9d65056",
+  "hash": "",
+  "datastrid": "368fd6653afe442981ef7ff1cbc7a0e9",
+  "utime": "1710235824",
+  "last": "",
+  "name": "TPS2116DRLR"
+ },
+ "C15127": {
+  "attrs": "package`SOT-23_L2.9-W1.3-P1.90-LS2.4-BR`Supplier`LCSC`Manufacturer`Alpha & Omega Semicon`Manufacturer Part`AO3401A`Supplier Part`C15127`JLCPCB Part Class`Basic Part`",
+  "puuid": "2a819e02584e46aea9f04b619de61270",
+  "uuid": "47d98c9c68d6170a5582756e1844827b",
+  "hash": "",
+  "datastrid": "4fb675196e7c421e828c3359e5024f89",
+  "utime": "1732100428",
+  "last": "",
+  "name": "AO3401A"
+ },
+ "C32346": {
+  "attrs": "package`FC-135R_L3.2-W1.5`Supplier`LCSC`Manufacturer`Seiko Epson`Manufacturer Part`Q13FC13500004`Supplier Part`C32346`JLCPCB Part Class`Basic Part`",
+  "puuid": "9a8f1619bfc64a44992219e8fb24b1dd",
+  "uuid": "1b4950aa20f416ecba5c6ca916ddd694",
+  "hash": "",
+  "datastrid": "66082407aa79440fb7f8931ae86dcd45",
+  "utime": "1731072006",
+  "last": "",
+  "name": "Q13FC13500004"
+ },
+ "C318884": {
+  "attrs": "package`SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5`Supplier`LCSC`Manufacturer`XKB Connection`Manufacturer Part`TS-1187A-B-A-B`Supplier Part`C318884`JLCPCB Part Class`Basic Part`",
+  "puuid": "5b5b16d7faee41f894243f3dab7ab98e",
+  "uuid": "584d673271dd43738fb1ad2dd2772015",
+  "hash": "",
+  "datastrid": "35a197d05caf4f768d4c4c0a937d0373",
+  "utime": "1757403670",
+  "last": "",
+  "name": "TS-1187A-B-A-B"
+ },
+ "C431540": {
+  "attrs": "package`SW-TH_MSK12C02`Supplier`LCSC`Manufacturer`SHOU HAN`Manufacturer Part`MSK12C02`Supplier Part`C431540`JLCPCB Part Class`Extended Part`",
+  "puuid": "f66711cfd33f4c908e1bafbce46c9bda",
+  "uuid": "20682c339523482a9e7bc335454b199a",
+  "hash": "",
+  "datastrid": "7b1ec03456cd4c29ac227a55ab42a0f9",
+  "utime": "1704424217",
+  "last": "",
+  "name": "MSK12C02"
+ },
+ "C295747": {
+  "attrs": "package`CONN-SMD_P2.00_S2B-PH-SM4-TB-LF-SN`Supplier`LCSC`Manufacturer`JST`Manufacturer Part`S2B-PH-SM4-TB(LF)(SN)`Supplier Part`C295747`JLCPCB Part Class`Extended Part`",
+  "puuid": "a54eec112d4e47d8b8028fdda8c2c5b8",
+  "uuid": "c9bcd71204854866a129a5264511c0b4",
+  "hash": "",
+  "datastrid": "e2ea7e0a97534233927f190ef213f1ab",
+  "utime": "1719208803",
+  "last": "",
+  "name": "S2B-PH-SM4-TB(LF)(SN)"
+ },
+ "C492403": {
+  "attrs": "package`HDR-TH_4P-P2.54-V-M`Supplier`LCSC`Manufacturer`XFCN`Manufacturer Part`PZ254V-11-04P`Supplier Part`C492403`JLCPCB Part Class`Extended Part`",
+  "puuid": "89f5280378144b629de4998ef974b6b8",
+  "uuid": "6f4f9c0e1e234296afbc9c06025f2007",
+  "hash": "",
+  "datastrid": "806757e1916f462cafcab28f939ef553",
+  "utime": "1741164611",
+  "last": "",
+  "name": "PZ254V-11-04P"
+ },
+ "C1653": {
+  "attrs": "package`C0603`Supplier`LCSC`Manufacturer`FH`Manufacturer Part`0603CG220J500NT`Supplier Part`C1653`JLCPCB Part Class`Basic Part`",
+  "puuid": "f8151fdc728a41ebbc304e11d39e5437",
+  "uuid": "0df889f60d5fcd0b04075072c8eba86e",
+  "hash": "",
+  "datastrid": "56428e3684714eb198070961c97933b2",
+  "utime": "1782971525",
+  "last": "",
+  "name": "0603CG220J500NT"
+ },
+ "C25803": {
+  "attrs": "package`R0603`Supplier`LCSC`Manufacturer`UNI-ROYAL`Manufacturer Part`0603WAF1003T5E`Supplier Part`C25803`JLCPCB Part Class`Basic Part`",
+  "puuid": "398691f1f785460098bbe5ee6590333c",
+  "uuid": "5ff01e5b28266f76e3c6ac889a7fdd07",
+  "hash": "",
+  "datastrid": "227290d5e26347cd95e40ebf406476d0",
+  "utime": "1794217030",
+  "last": "",
+  "name": "0603WAF1003T5E"
+ },
+ "_source": "JLCEDA/EasyEDA Official Library (https://lceda.cn/ , https://easyeda.com)"
+}

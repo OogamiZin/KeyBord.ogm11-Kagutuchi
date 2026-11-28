@@ -2,7 +2,7 @@
 
 [ogm10-Jupiter](https://github.com/OogamiZin/KeyBord.ogm10-Jupiter) をベースにした、nRF52840（Raytac MDBT50Q）+ RMK の無線キーボードです。キーピッチを 17 × 16.5 mm に詰め、単3乾電池2本で動かします。
 
-> 設計中です。基板・ケース・ファームウェアのデータはまだありません。
+> 設計中です。回路図まであります（[pcb/](pcb/)）。基板・ケース・ファームウェアはまだです。
 
 ## Jupiter からの変更点
 
@@ -63,7 +63,7 @@ USB-C ─┬─ ESD ─ LDO 3.3V ──┐
 
 - [x] キーピッチ・無線モジュール・電源方式の決定
 - [x] 電源まわりの部品選定（JLCPCB 在庫確認）
-- [ ] 回路図（EasyEDA Standard）
+- [x] 回路図（EasyEDA Standard）→ [pcb/README.md](pcb/README.md)
 - [ ] 基板レイアウト
 - [ ] トッププレート・ボトムケース（電池ボックス一体）
 - [ ] RMK ファームウェア
