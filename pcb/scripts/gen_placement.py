@@ -61,7 +61,7 @@ put('U3', 100.5, 60.75, 'api:C5119772', 180)
 put('X1', 90.0, 57.5, 'api:C32346')
 put('C10', 87.0, 55.0, 'jupiter:C2'); put('C11', 92.6, 55.0, 'jupiter:C2')
 put('C7', 111.7, 54.8, 'jupiter:C2'); put('C8', 111.7, 56.8, 'jupiter:C2'); put('C9', 111.7, 58.8, 'jupiter:C2')
-put('SW_RST1', 76.0, 56.8, 'api:C318884')
+put('SW_RST1', 119.0, 56.5, 'api:C318884')   # モジュール右側（リセットピン側）
 
 missing = set(nets) - set(P)
 assert not missing, missing
