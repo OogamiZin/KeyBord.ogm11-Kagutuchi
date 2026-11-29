@@ -66,7 +66,7 @@ put('SW_RST1', 119.0, 56.5, 'api:C318884')   # モジュール右側（リセッ
 missing = set(nets) - set(P)
 assert not missing, missing
 holes = [(186.4, 12.25), (163.75, 50.5), (20.1, 58.5), (58.4, 58.5), (149.75, 58.5)]
-out = dict(board=dict(w=W, h=H, notch=[95.2, 105.8, 66.9]),  # アンテナ下は切り欠き holes=holes, hole_d=2.2, parts=P,
+out = dict(board=dict(w=W, h=H, notch=[95.2, 105.8, 66.9]), holes=holes, hole_d=2.2, parts=P,  # notch: アンテナ下の切り欠き
            keys={k: v for k, v in key.items() if not k.startswith('ENC')})
 json.dump(out, open(os.path.join(HERE, 'placement.json'), 'w'), ensure_ascii=False, indent=1)
 print(len(P), 'parts')
