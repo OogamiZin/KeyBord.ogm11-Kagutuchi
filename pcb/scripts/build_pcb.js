@@ -106,9 +106,13 @@
     };
     const shapes = [];
     for (const [ref, p] of Object.entries(placement.parts)) shapes.push(place(tpl(p.src), p, ref));
-    // 外形（角 R1mm 相当の面取りなし長方形）
+    // 外形
     const W = placement.board.w * MM, H = placement.board.h * MM;
-    const c = [[0, 0], [W, 0], [W, H], [0, H], [0, 0]].map(([x, y]) => `${r4(BX + x)} ${r4(BY + y)}`).join(' ');
+    // アンテナ部の切り欠き（board.notch = [x0, x1, y0]：x0〜x1、y0〜手前の縁）
+    const n = placement.board.notch;
+    const poly = n ? [[0, 0], [W, 0], [W, H], [n[1] * MM, H], [n[1] * MM, n[2] * MM], [n[0] * MM, n[2] * MM], [n[0] * MM, H], [0, H], [0, 0]]
+                   : [[0, 0], [W, 0], [W, H], [0, H], [0, 0]];
+    const c = poly.map(([x, y]) => `${r4(BX + x)} ${r4(BY + y)}`).join(' ');
     shapes.push(`TRACK~1~10~~${c}~${gid()}~0`);
     for (const [x, y] of Object.values(placement.keys || {})) // スイッチ中央の軸穴 φ5mm
       shapes.push(`HOLE~${r4(BX + x * MM)}~${r4(BY + y * MM)}~${r4(2.5 * MM)}~${gid()}~0`);
